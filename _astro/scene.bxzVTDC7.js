@@ -1,1 +1,0 @@
-export{t as createC}from"./scene.D4rI5to8.js";

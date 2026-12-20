@@ -1,4 +1,4 @@
-import{C as e,E as t,F as n,I as r,L as i,M as a,N as o,O as s,P as c,T as l,_ as u,c as d,d as f,g as p,h as m,i as h,j as g,k as _,l as v,m as y,n as b,s as x,u as S,v as ee,x as te,y as ne}from"./core.C-H63YFP.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=b+`
+import{C as e,E as t,F as n,I as r,L as i,M as a,N as o,O as s,P as c,T as l,_ as u,c as d,d as f,g as p,h as m,i as h,j as g,k as _,l as v,m as y,n as b,s as x,u as S,v as ee,x as te,y as ne}from"./core.CYxm1KHv.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=b+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uC0, uC1, uCov, uGlow, uRise; uniform sampler2D uTrail; uniform sampler3D uN; uniform vec4 uTouch[4];
 const float WALL_H = ${C.toFixed(3)}; const float WX0 = ${w.toFixed(4)}; const float WX1 = ${T.toFixed(4)};
 const vec3 COLD = vec3(0.72, 0.86, 1.0); const vec3 AKA = vec3(1.0, 0.56, 0.24);
