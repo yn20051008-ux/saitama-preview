@@ -1,4 +1,4 @@
-import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as p,i as m,j as h,k as ee,l as te,n as g,s as _,u as v,v as y,w as b,x as ne,y as x,z as S}from"./core.D73Wlzp7.js";var C=g+`
+import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as p,i as m,j as h,k as ee,l as te,n as g,s as _,u as v,v as y,w as b,x as ne,y as x,z as S}from"./core.FXAVlopo.js";var C=g+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uHead, uFront, uYS; uniform sampler2D uStitch; uniform vec4 uTouch[6];
 const vec3 COLD = vec3(0.74, 0.88, 1.0); const vec3 AKA = vec3(1.0, 0.55, 0.22);
 float bxOf(float x){ return clamp((x - uBX.x) / (uBX.y - uBX.x), 0.0, 1.0); }
@@ -98,7 +98,7 @@ void main(){
   float dir = aSeed.w < 0.5 ? 1.0 : -1.0; float s = fract(aSeed.x + dir * uTime * (0.02 + aSeed.z * 0.03));
   float sClosed = aSeed.w < 0.5 ? s * uSWall : uSWall + (1.0 - s) * (1.0 - uSWall); float sv = mix(sClosed, s, uGate);
   float near = 1.0 - smoothstep(0.0, 0.03, abs(sv - uSWall));
-  vec2 xz = texture(uPath, vec2(sv, 0.5)).xy; vec2 t2 = texture(uPath, vec2(sv + 0.004, 0.5)).xy - xz; vec2 nr = normalize(vec2(-t2.y, t2.x) + 1e-6);
+  vec2 xz = hl(texture(uPath, vec2(sv, 0.5))); vec2 t2 = hl(texture(uPath, vec2(sv + 0.004, 0.5))) - xz; vec2 nr = normalize(vec2(-t2.y, t2.x) + 1e-6);
   xz += nr * (aSeed.y - 0.5) * (0.012 + 0.05 * near * (1.0 - uGate));
   vec3 p = vec3(xz.x, hOf(xz) * uYS * riseOf(xz) + 0.006, xz.y);
   gl_Position = uVP * vec4(p, 1.0); float d = length(p - uCam);

@@ -1,4 +1,4 @@
-import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as ee,i as p,j as m,k as h,l as g,n as _,s as v,u as y,v as b,w as x,x as te,y as ne,z as S}from"./core.D73Wlzp7.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=_+`
+import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as ee,i as p,j as m,k as h,l as g,n as _,s as v,u as y,v as b,w as x,x as te,y as ne,z as S}from"./core.FXAVlopo.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=_+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uC0, uC1, uCov, uGlow, uRise; uniform sampler2D uTrail; uniform sampler3D uN; uniform vec4 uTouch[4];
 const float WALL_H = ${C.toFixed(3)}; const float WX0 = ${w.toFixed(4)}; const float WX1 = ${T.toFixed(4)};
 const vec3 COLD = vec3(0.72, 0.86, 1.0); const vec3 AKA = vec3(1.0, 0.56, 0.24);
@@ -163,7 +163,7 @@ void main(){
   float sOpen = s;
   float sv = mix(sClosed, sOpen, uGate);
   float near = 1.0 - smoothstep(0.0, 0.035, abs(sv - uSWall));
-  vec2 xz = texture(uPath, vec2(sv, 0.5)).xy; vec2 xz2 = texture(uPath, vec2(sv + 0.004, 0.5)).xy; vec2 tn = normalize(xz2 - xz + 1e-6); vec2 nr = vec2(-tn.y, tn.x);
+  vec2 xz = hl(texture(uPath, vec2(sv, 0.5))); vec2 xz2 = hl(texture(uPath, vec2(sv + 0.004, 0.5))); vec2 tn = normalize(xz2 - xz + 1e-6); vec2 nr = vec2(-tn.y, tn.x);
   float lat = (aSeed.y - 0.5); xz += nr * lat * lat * sign(lat) * 4.0 * (0.010 + 0.03 * near * (1.0 - uGate));
   vec3 p = vec3(xz.x, hOf(xz) + 0.0035 + 0.006 * near * (1.0 - uGate) * aSeed.z, xz.y);
   gl_Position = uVP * vec4(p, 1.0); vDist = length(p - uCam);

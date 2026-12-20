@@ -1,1 +1,0 @@
-export{t as createC}from"./scene.7nhG6-Tw.js";
