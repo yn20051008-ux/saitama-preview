@@ -1,4 +1,4 @@
-import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as p,i as m,j as h,k as ee,l as te,n as g,s as _,u as v,v as y,w as b,x as ne,y as x,z as S}from"./core.FXAVlopo.js";var C=g+`
+import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as p,i as m,j as h,k as ee,l as te,n as g,s as _,u as v,v as y,w as b,x as ne,y as x,z as S}from"./core.BO0utaX3.js";var C=g+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uHead, uFront, uYS; uniform sampler2D uStitch; uniform vec4 uTouch[6];
 const vec3 COLD = vec3(0.74, 0.88, 1.0); const vec3 AKA = vec3(1.0, 0.55, 0.22);
 float bxOf(float x){ return clamp((x - uBX.x) / (uBX.y - uBX.x), 0.0, 1.0); }

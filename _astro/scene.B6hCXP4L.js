@@ -1,4 +1,4 @@
-import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as ee,i as p,j as m,k as h,l as g,n as _,s as v,u as y,v as b,w as x,x as te,y as ne,z as S}from"./core.FXAVlopo.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=_+`
+import{B as e,E as t,F as n,I as r,L as i,M as a,O as o,P as s,R as c,S as l,b as u,d,f,g as ee,i as p,j as m,k as h,l as g,n as _,s as v,u as y,v as b,w as x,x as te,y as ne,z as S}from"./core.BO0utaX3.js";var C=.36,w=f.border.x0-.45,T=f.border.x1+.45,E=_+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uC0, uC1, uCov, uGlow, uRise; uniform sampler2D uTrail; uniform sampler3D uN; uniform vec4 uTouch[4];
 const float WALL_H = ${C.toFixed(3)}; const float WX0 = ${w.toFixed(4)}; const float WX1 = ${T.toFixed(4)};
 const vec3 COLD = vec3(0.72, 0.86, 1.0); const vec3 AKA = vec3(1.0, 0.56, 0.24);
