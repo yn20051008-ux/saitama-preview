@@ -1,0 +1,1 @@
+var e=new Map;function t(t){e.has(t)||e.set(t,fetch(t).then(e=>e.blob()))}function n(t){let n=e.get(t)??null;return e.delete(t),n}var r=e=>e.replace(`15s`,`60s`);export{t as n,n as r,r as t};

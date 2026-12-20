@@ -2,5 +2,7 @@ var e=[`EXT_color_buffer_float`,`EXT_color_buffer_half_float`,`OES_texture_float
 `),o.textContent=`拡張の一覧（${c.ext.length}件）`,o.style.cursor=`pointer`,s.textContent=c.ext.join(`
 `),a.append(o,s);let l=document.querySelector(`.site-header`),u=()=>{n.style.top=`${Math.round(l?.getBoundingClientRect().bottom??0)+8}px`;let t=e();r.textContent=[`ヒーローの状態：${t.state}`,`静止画になった理由：${t.reason||`（なし）`}`,`最後の例外：${t.error||`（なし）`}`,...t.stack?[t.stack]:[],`作り直し：${t.rebuilds} 回　描画先を失った：${t.lost} 回`,...t.rec?[`録画：${t.rec}`]:[],`代わりの方法の記録：${t.notes.length?`
   `+t.notes.join(`
-  `):`（なし）`}`].join(`
+  `):`（なし）`}`,...t.timings.length?[`3D を作る各段：
+  ${t.timings.join(`
+  `)}`]:[]].join(`
 `)};u(),n.append(r,i,a),document.body.append(n),setInterval(u,1e3)}export{n as showDiag};
