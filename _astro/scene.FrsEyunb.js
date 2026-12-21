@@ -1,4 +1,4 @@
-import{B as e,C as t,D as n,F as r,H as i,L as a,M as o,P as s,R as c,S as l,T as u,U as d,V as f,_ as p,f as m,i as h,j as ee,k as g,l as te,n as _,p as v,s as y,u as ne,w as re,y as b,z as ie}from"./core.BP0_Wi6g.js";var x=_+`
+import{B as e,C as t,D as n,F as r,H as i,L as a,M as o,P as s,R as c,S as l,T as u,U as d,V as f,_ as p,f as m,i as h,j as ee,k as g,l as te,n as _,p as v,s as y,u as ne,w as re,y as b,z as ie}from"./core.DaFbhg7m.js";var x=_+`
 uniform vec3 uCam, uSun; uniform float uTime, uDawn, uD, uSeedX, uHead, uFront, uYS; uniform sampler2D uStitch; uniform vec4 uTouch[6];
 const vec3 COLD = vec3(0.74, 0.88, 1.0); const vec3 AKA = vec3(1.0, 0.55, 0.22);
 float bxOf(float x){ return clamp((x - uBX.x) / (uBX.y - uBX.x), 0.0, 1.0); }
